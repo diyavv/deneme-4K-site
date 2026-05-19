@@ -1,0 +1,16 @@
+
+> premium-demo@0.1.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 358ms
+
+ GET / 200 in 709ms (next.js: 432ms, application-code: 277ms)
+ GET / 200 in 50ms (next.js: 5ms, application-code: 45ms)
+ GET / 200 in 41ms (next.js: 3ms, application-code: 37ms)
+✓ Compiled in 195ms
+ GET / 200 in 144ms (next.js: 63ms, application-code: 81ms)
+ GET / 200 in 189ms (next.js: 4ms, application-code: 185ms)
+ GET / 200 in 43ms (next.js: 4ms, application-code: 39ms)
